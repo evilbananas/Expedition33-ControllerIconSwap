@@ -11,7 +11,7 @@ UE4SS v4.0.0 is included in the download, so you don't need to install it separa
 
 ## Installation
 
-Download the zip from [Releases](https://github.com/evilbananas/ClairObscurExpedition33-ControllerPromptSwap/releases) and extract it into the top-level game folder, the one containing `Expedition33_Steam.exe`.
+Download the zip from [Releases](https://github.com/evilbananas/Expedition33-ControllerPromptSwap/releases) and extract it into the top-level game folder, the one containing `Expedition33_Steam.exe`.
 
 You should end up with:
 ```
