@@ -8,7 +8,7 @@ local ICONS = "PS5"
 local TYPES = { PS5 = "PS5", Xbox = "Generic" }
 local wanted = TYPES[ICONS]
 if not wanted then
-    print("[ControllerPromptSwap] Unknown ICONS value \"" .. tostring(ICONS) .. "\", use \"PS5\" or \"Xbox\"\n")
+    print("[ControllerIconSwap] Unknown ICONS value \"" .. tostring(ICONS) .. "\", use \"PS5\" or \"Xbox\"\n")
     return
 end
 
@@ -18,7 +18,7 @@ local function enforce(subsystem)
     local current = subsystem:GetCurrentGamepadName():ToString()
     if current ~= wanted then
         subsystem:SetGamepadInputType(FName(wanted))
-        print("[ControllerPromptSwap] Game detected gamepad type " .. current .. ", set it to " .. wanted .. "\n")
+        print("[ControllerIconSwap] Game detected gamepad type " .. current .. ", set it to " .. wanted .. "\n")
     end
 end
 
@@ -39,10 +39,10 @@ local function attach(subsystem)
         event:Add(subsystem, "SetCurrentInputType")
     end)
     if not ok then
-        print("[ControllerPromptSwap] Couldn't listen for controller detection: " .. tostring(err) .. "\n")
+        print("[ControllerIconSwap] Couldn't listen for controller detection: " .. tostring(err) .. "\n")
         return
     end
-    print("[ControllerPromptSwap] Forcing gamepad type " .. wanted .. "\n")
+    print("[ControllerIconSwap] Forcing gamepad type " .. wanted .. "\n")
     enforce(subsystem)
 end
 
