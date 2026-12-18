@@ -11,7 +11,7 @@ UE4SS v4.0.0 is included in the download, so you don't need to install it separa
 
 ## Installation
 
-Download the zip from [Releases](https://github.com/evilbananas/Expedition33-ControllerIconSwap/releases) and extract it into the top-level game folder, the one containing `Expedition33_Steam.exe`.
+Download the zip for the icons you want (PS5 or Xbox) from [Releases](https://github.com/evilbananas/Expedition33-ControllerIconSwap/releases) and extract it into the top-level game folder, the one containing `Expedition33_Steam.exe`.
 
 You should end up with:
 ```
@@ -26,7 +26,7 @@ Sandfall\Binaries\Win64\
 
 > If already using UE4SS, extract only the `ue4ss\Mods\ControllerIconSwap` folder into your existing UE4SS `Mods` folder.
 
-To show Xbox prompts instead, edit this line at the top of `ue4ss\Mods\ControllerIconSwap\Scripts\main.lua`:
+To switch icon sets later, edit this line at the top of `ue4ss\Mods\ControllerIconSwap\Scripts\main.lua`:
 ```lua
 local ICONS = "PS5" -- or "Xbox"
 ```
