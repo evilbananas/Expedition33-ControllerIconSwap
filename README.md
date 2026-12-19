@@ -5,13 +5,13 @@ A [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) mod for **Clair Obscur: Expediti
 Useful if the game shows Xbox prompts with your PlayStation controller, for example through Steam Input. The mod sets the controller type the game uses for its prompts, so the button icons and the controller picture in Settings both change. It runs again whenever the game detects a controller, and no game files are modified.
 
 ## Requirements
-- Clair Obscur: Expedition 33 (Steam)
+- Clair Obscur: Expedition 33 (Steam or GOG; only Steam has been tested)
 
 UE4SS v4.0.0 is included in the download, so you don't need to install it separately.
 
 ## Installation
 
-Download the zip for the icons you want (PS5 or Xbox) from [Releases](https://github.com/evilbananas/Expedition33-ControllerIconSwap/releases) and extract it into the top-level game folder, the one containing `Expedition33_Steam.exe`.
+Download the zip for the icons you want (PS5 or Xbox) from [Releases](https://github.com/evilbananas/Expedition33-ControllerIconSwap/releases) and extract it into the top-level game folder, the one containing the `Sandfall` folder.
 
 You should end up with:
 ```
