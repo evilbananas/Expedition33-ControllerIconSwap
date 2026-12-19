@@ -5,7 +5,7 @@ A [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) mod for **Clair Obscur: Expediti
 Useful if the game shows Xbox prompts with your PlayStation controller, for example through Steam Input. The mod sets the controller type the game uses for its prompts, so the button icons and the controller picture in Settings both change. It runs again whenever the game detects a controller, and no game files are modified.
 
 ## Requirements
-- Clair Obscur: Expedition 33 (Steam or GOG; only Steam has been tested)
+- Clair Obscur: Expedition 33 (only tested on Steam)
 
 UE4SS v4.0.0 is included in the download, so you don't need to install it separately.
 
